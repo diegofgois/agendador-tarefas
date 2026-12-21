@@ -11,7 +11,7 @@ public interface TarefasConverter {
 
     TarefasEntity paraTarefaEntity(TarefasDTO dto);
 
-    TarefasDTO parTarefaDTO(TarefasEntity entity);
+    TarefasDTO paraTarefaDTO(TarefasEntity entity);
 
     List<TarefasEntity> paraListaTarefasEntity(List<TarefasDTO> dtos);
 
